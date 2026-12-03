@@ -3,18 +3,13 @@
 // Product catalogue: edit names, prices, categories and image URLs here.
 const products = [
   {id:1,name:'Stylish T-Shirt',price:1500,category:'Fashion',image:'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=700&auto=format&fit=crop'},
-  {id:2,name:'Smart Watch',price:4000,category:'Electronics',image:'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=700&auto=format&fit=crop'},
+  {id:2,name:'Smart Watch',price:5000,category:'Electronics',image:'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=700&auto=format&fit=crop'},
   {id:3,name:'Running Shoes',price:3500,category:'Shoes',image:'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=700&auto=format&fit=crop'},
   {id:4,name:'Headphones',price:4500,category:'Electronics',image:'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=700&auto=format&fit=crop'},
   {id:5,name:'Backpack',price:2500,category:'Accessories',image:'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=700&auto=format&fit=crop'},
   {id:6,name:'Sunglasses',price:1800,category:'Accessories',image:'https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=700&auto=format&fit=crop'},
   {id:7,name:'Casual Shirt',price:2200,category:'Fashion',image:'https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=700&auto=format&fit=crop'},
-  {id:8,name:'Sneakers',price:4000,category:'Shoes',image:'https://images.unsplash.com/photo-1549298916-b41d501d3772?w=700&auto=format&fit=crop'},
-  {id:9,name:'Sneakers',price:4000,category:'Shoes',image:'https://images.unsplash.com/photo-1560769629-975ec94e6a86?q=80&w=464&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D'},
-  {id:10,name:'smart watch',price:5000,category:'Shoes',image:'https://images.unsplash.com/photo-1660844817855-3ecc7ef21f12?q=80&w=1386&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D'},
-  {id:11,name:'sendal',price:2000,category:'Shoes',image:'https://plus.unsplash.com/premium_photo-1676234844384-82e1830af724?q=80&w=388&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D'},
-
-  
+  {id:8,name:'Sneakers',price:4000,category:'Shoes',image:'https://images.unsplash.com/photo-1549298916-b41d501d3772?w=700&auto=format&fit=crop'}
 ];
 
 const money = amount => `Rs. ${Number(amount).toLocaleString('en-PK')}`;
